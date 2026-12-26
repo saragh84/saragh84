@@ -1,16 +1,49 @@
-## Hi there 👋
+Hi, I’m Sara Ghorbani 👋
 
-<!--
-**saragh84/saragh84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering Student | Python Learner | Aspiring Data Scientist
 
-Here are some ideas to get you started:
+I’m a Computer Engineering student interested in programming, data analysis, and discovering insights from data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I’m focusing on improving my Python skills and exploring the fields of Data Mining and Data Science.
+
+🎯 Interests & Goals
+
+• 📊 Data Mining
+• 🔍 Data Science
+• 🐍 Python Programming
+• 💡 Continuous Learning and Problem Solving
+
+🛠️ Skills & Technologies
+
+Programming Languages
+
+• Python
+• HTML
+• CSS
+
+Tools
+
+• Git & GitHub
+• Microsoft Excel
+
+🌱 Currently Learning
+
+• Improving Python programming skills
+• Exploring Data Mining concepts
+• Building a foundation in Data Science
+
+📚 About Me
+
+• 🎓 Computer Engineering Student
+• 🌍 English: Intermediate
+• 🚀 Interested in growing as a developer and future Data Scientist
+• 📖 Always eager to learn new technologies and improve my skills
+
+📫 Connect With Me
+
+• GitHub: [@saragh84] (https://github.com/saragh84)
+
+⸻
+
+Learning today, building tomorrow. ✨
+
